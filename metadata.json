@@ -1,0 +1,6 @@
+{
+  "name": "CHADO DOG BARBER",
+  "description": "Barbearia premium em Caxias do Sul, RS. Cortes masculinos, degradê, barba completa e atendimento de alto padrão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
